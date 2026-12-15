@@ -5,7 +5,7 @@
     "force_update": true,
     "title": "নতুন আপডেট এসেছে!",
     "message": "রমযান ক্যালেন্ডার ২০২৭-এর নতুন সময়সূচি ও ডোনার তালিকা আপডেট করা হয়েছে। চালিয়ে যেতে এখনই আপডেট করুন।",
-    "update_url": "https://example.com/ramadan-calendar-2027/",
+    "update_url": "https://example.com/app/load/ramadan-calendar/",
     "button_text": "এখনই আপডেট করুন"
   },
   "donors": {
